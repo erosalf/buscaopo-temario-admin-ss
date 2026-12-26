@@ -1,0 +1,74 @@
+{
+  "piloto": "Cuerpo Administrativo de la Administración de la Seguridad Social",
+  "convocatoria": "BOE-A-2026-27055",
+  "fecha_generacion": "2026-12-26T16:56:41+01:00",
+  "zona": "Europe/Madrid",
+  "estado": "Paquete .mbz y manifiesto MD5 listos y verificados localmente. Todavía no importado en un servidor Moodle externo porque no se ha indicado ninguno.",
+  "recuentos": {
+    "bloques_oficiales_anexo_i": 2,
+    "temas_oficiales": 36,
+    "bloques_notebooklm": 4,
+    "leyes_consolidadas": 23,
+    "preguntas": 40,
+    "preguntas_por_bloque": {
+      "1": 10,
+      "2": 10,
+      "3": 10,
+      "4": 10
+    },
+    "paginas_html": 5,
+    "enlaces_notebooklm": 4,
+    "secciones_curso": 5
+  },
+  "cuadernos_notebooklm": [
+    {
+      "bloque": 1,
+      "title": "BuscaOpo Admin SS · Bloque 1: Constitución e Instituciones",
+      "url": "https://notebook.google.com/notebook/1a57aa41-5ead-4b32-9b0f-a5e164fff45e",
+      "sources": 10
+    },
+    {
+      "bloque": 2,
+      "title": "BuscaOpo Admin SS · Bloque 2: Derecho Administrativo y Empleo Público",
+      "url": "https://notebook.google.com/notebook/df4304bd-959a-404b-bba7-1d37f3008379",
+      "sources": 7
+    },
+    {
+      "bloque": 3,
+      "title": "BuscaOpo Admin SS · Bloque 3: Igualdad, Discapacidad, Dependencia y Datos",
+      "url": "https://notebook.google.com/notebook/9e268028-596d-4ab5-983a-d473409be85f",
+      "sources": 7
+    },
+    {
+      "bloque": 4,
+      "title": "BuscaOpo Admin SS · Bloque 4: Temario Específico Seguridad Social",
+      "url": "https://notebook.google.com/notebook/c3182926-6c18-488b-9953-9748e0d262ed",
+      "sources": 4
+    }
+  ],
+  "entregables": {
+    "mbz": {
+      "ruta": "03-moodle-export/buscaopo-admin-ss-BOE-A-2026-27055.mbz",
+      "bytes": 54823,
+      "md5": "deff1badca23f47b698c7d0e968755ca",
+      "sha256": "3714f8723a8a763838bd4cb05d94e5d3d9be5d20f84dac540db2c94303937adf"
+    },
+    "moodle_xml": {
+      "ruta": "03-moodle-export/bancos-preguntas/preguntas-admin-ss-moodle.xml",
+      "bytes": 67561,
+      "md5": "b39096087d06fd6932187a339f139d8d",
+      "sha256": "13fcb5a30dd70f99501d1f963678e152a1e0ce74cf57bf01bdf71ce4a185458a"
+    },
+    "gift": {
+      "ruta": "03-moodle-export/bancos-preguntas/preguntas-admin-ss.gift",
+      "bytes": 22567,
+      "md5": "d9a122caa359d0da06412abf562229c6",
+      "sha256": "77ab333715c9c53986314a335f2725fa6742c35ee52b4428dc402e88c72417d6"
+    }
+  },
+  "nota_checksum_json": "El MD5 y el SHA-256 de publicacion-moodle.json no van dentro del propio JSON, porque un fichero no puede contener su propia huella. Están en PUBLICACION-MOODLE.md5.",
+  "avisos_verificacion": [
+    "Bloque 1, pregunta 5: corregida y verificada con el BOE consolidado. El enunciado dice ahora «en el plazo máximo de un mes», plazo literal del art. 2.5 de la LO 3/1981 (BOE-A-1981-10325) para formular sucesivas propuestas. La respuesta correcta es B.",
+    "Bloque 3, pregunta 2: corregida y verificada con el BOE consolidado. La justificación cita el art. 89.5 del TREBEP (BOE-A-2015-11719): reserva del puesto durante los seis primeros meses y retribuciones íntegras durante los dos primeros meses. La respuesta correcta es C."
+  ]
+}

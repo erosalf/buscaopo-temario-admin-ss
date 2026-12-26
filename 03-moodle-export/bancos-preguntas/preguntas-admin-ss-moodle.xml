@@ -1,0 +1,1343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/Bloque 1 · Constitución e Instituciones</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>B1 P1</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>¿Qué mayoría se exige en el Congreso de los Diputados y en el Senado para aprobar una reforma constitucional por el procedimiento ordinario en primera instancia?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Art. 167.1 CE («Los proyectos de reforma constitucional deberán ser aprobados por una mayoría de tres quintos de cada una de las Cámaras»).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mayoría absoluta en ambas Cámaras.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dos tercios de cada una de las Cámaras.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Tres quintos de cada una de las Cámaras.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mayoría simple en el Senado y absoluta en el Congreso.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B1 P2</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>¿Cuál de los siguientes derechos puede ser suspendido de forma individual para personas determinadas en investigaciones sobre bandas armadas o elementos terroristas?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Art. 55.2 CE, que permite suspender de forma individual los derechos reconocidos en los arts. 17.2 (duración de la detención preventiva), 18.2 (inviolabilidad del domicilio) y 18.3 (secreto de las comunicaciones).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>El derecho a la vida y a la integridad física y moral.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>El secreto de las comunicaciones.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>El derecho a la tutela judicial efectiva.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>El derecho de huelga.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B1 P3</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>¿Cuál es el plazo general para interponer un recurso de amparo constitucional frente a violaciones de derechos originadas por un acto u omisión de un órgano judicial?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Art. 44.2 LOTC (LO 2/1979) («El plazo para interponer el recurso de amparo será de 30 días, a partir de la notificación de la resolución recaída en el proceso judicial»).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>15 días.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>20 días.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>30 días.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>3 meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B1 P4</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según el artículo 65.2 de la Constitución Española, ¿qué acto del Rey NO necesita ser refrendado?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Arts. 64.1 y 65.2 CE («El Rey nombra y releva libremente a los miembros civiles y militares de su Casa», constituyendo la excepción al refrendo exigido con carácter general en el art. 64.1).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>La sanción y promulgación de las leyes.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>El nombramiento del Presidente del Tribunal Constitucional.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>El nombramiento y relevo libre de los miembros civiles y militares de su Casa.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>La convocatoria de referéndum.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B1 P5</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si en la elección del Defensor del Pueblo no se alcanza la mayoría de tres quintos en ambas Cámaras en la primera votación, ¿qué mayorías bastan tras formularse nuevas propuestas en el plazo máximo de un mes?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Art. 2.5 LODP (LO 3/1981) («En caso de no alcanzarse las mencionadas mayorías, se procederá en nueva sesión de la Comisión, y en el plazo máximo de un mes, a formular sucesivas propuestas. En tales casos una vez conseguida la mayoría de los tres quintos en el Congreso, la designación quedará realizada al alcanzarse la mayoría absoluta del Senado»).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mayoría absoluta en el Congreso y mayoría simple en el Senado.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Tres quintos del Congreso y mayoría absoluta del Senado.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tres quintos del Senado y mayoría absoluta del Congreso.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mayoría simple en ambas Cámaras.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B1 P6</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según la redacción vigente del artículo 26 de la Ley Orgánica del Poder Judicial, ¿cuál de los siguientes NO figura entre los tribunales a los que se atribuye el ejercicio de la potestad jurisdiccional?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Art. 26 LOPJ (LO 6/1985), que enumera: Jueces y juezas de paz, Tribunales de Instancia, Audiencias Provinciales, Tribunales Superiores de Justicia, Tribunal Central de Instancia, Audiencia Nacional y Tribunal Supremo.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tribunales de Instancia.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tribunal Central de Instancia.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Tribunales Económico-Administrativos.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Audiencias Provinciales.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B1 P7</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>¿Cuál es el plazo que debe transcurrir como mínimo desde la presentación de una moción de censura hasta que pueda ser votada en el Congreso de los Diputados?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Art. 113.3 CE («La moción de censura no podrá ser votada hasta que transcurran cinco días desde su presentación»).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>48 horas.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>5 días.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>10 días.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>15 días.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B1 P8</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>En la organización central de la Administración General del Estado, ¿cuáles son los únicos órganos superiores?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Art. 55.3.a) LRJSP (Ley 40/2015) («Órganos superiores: 1.º Los Ministros. 2.º Los Secretarios de Estado»).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Los Ministros y los Subsecretarios.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Los Ministros, los Secretarios de Estado y los Subsecretarios.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Los Ministros y los Secretarios de Estado.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Los Secretarios de Estado y los Secretarios Generales.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B1 P9</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>De acuerdo con la Ley 7/1985 (LRBRL), ¿a partir de qué umbral de población es obligatorio que un municipio preste el servicio de transporte colectivo urbano de viajeros y medio ambiente urbano?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Art. 26.1.d) LRBRL (Ley 7/1985) («En los Municipios con población superior a 50.000 habitantes, además: transporte colectivo urbano de viajeros y medio ambiente urbano»).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Más de 5.000 habitantes.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Más de 20.000 habitantes.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Más de 50.000 habitantes.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Más de 100.000 habitantes.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B1 P10</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según el Real Decreto 501/2024, ¿qué rango tiene la Secretaría General de Inclusión dentro del Ministerio de Inclusión, Seguridad Social y Migraciones?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Art. 1.3.c) del RD 501/2024 («La Secretaría General de Inclusión, con rango de Subsecretaría»).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Rango de Secretaría de Estado.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Rango de Subsecretaría.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Rango de Dirección General.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Rango de Subdirección General.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Bloque 2 · Derecho Administrativo y Empleo Público</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>B2 P1</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>En los procedimientos iniciados a solicitud del interesado, si la norma reguladora no fija el plazo máximo para notificar la resolución expresa, ¿cuál será dicho plazo?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Ley 39/2015, artículo 21.3 (cuando las normas reguladoras no fijen el plazo máximo, éste será de tres meses).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Un mes.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Tres meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Seis meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Diez días hábiles.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B2 P2</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>¿Qué efecto tiene el silencio administrativo en un recurso de alzada interpuesto contra la desestimación por silencio administrativo de una solicitud (no incluida en las materias de silencio desestimatorio del art. 24.1, segundo párrafo)?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Ley 39/2015, artículo 24.1, párrafo tercero (en relación con el art. 122.2).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Desestimatorio en todo caso.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Caducidad del recurso a los tres meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Estimatorio, si llegado el plazo de resolución no se dicta y notifica resolución expresa.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Inadmisible por falta de acto expreso previo.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B2 P3</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Cuando una notificación por medios electrónicos sea de carácter obligatorio o elegida expresamente por el interesado, ¿cuándo se entenderá rechazada?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Ley 39/2015, artículo 43.2 (y RD 203/2021, arts. 44.5 y 45.1).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>A los cinco días hábiles desde su puesta a disposición sin acceder a su contenido.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>A los diez días hábiles desde su puesta a disposición sin acceder a su contenido.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>A los diez días naturales desde su puesta a disposición sin acceder a su contenido.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>A los quince días naturales desde el envío del aviso electrónico.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B2 P4</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>¿Cuál es el plazo para declarar la lesividad de un acto favorable anulable desde que se dictó el acto administrativo?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Ley 39/2015, artículo 107.2 (no podrá adoptarse una vez transcurridos cuatro años desde que se dictó el acto).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dos años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Cuatro años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Seis meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Un año.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B2 P5</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>¿Cuál es el plazo máximo para dictar y notificar la resolución de un recurso potestativo de reposición?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: A. Cita BOE: Ley 39/2015, artículo 124.2.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Un mes.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dos meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tres meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Quince días.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B2 P6</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>¿Qué plazo tiene el interesado para interponer un recurso contencioso-administrativo frente a una actuación en vía de hecho si NO hubiera formulado requerimiento previo a la Administración?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Ley 29/1998, artículo 46.3 (si no hubiere requerimiento, veinte días desde el inicio de la actuación; si lo hubiera, diez días desde la terminación del plazo del art. 30).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Diez días desde el inicio de la actuación.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Veinte días desde el día en que se inició la actuación administrativa en vía de hecho.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dos meses desde el inicio de la actuación.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Seis meses desde la finalización de la vía de hecho.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B2 P7</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según el TREBEP, ¿cuál es la duración del permiso por fallecimiento del cónyuge, pareja de hecho o familiar dentro del primer grado de consanguinidad?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Real Decreto Legislativo 5/2015 (TREBEP), artículo 48.a bis).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Cinco días hábiles.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Diez días hábiles.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tres días hábiles en la misma localidad y cinco en distinta localidad.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Cuatro días hábiles.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B2 P8</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>¿A partir de qué tiempo de duración determina la suspensión de funciones la pérdida del puesto de trabajo del funcionario?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Real Decreto Legislativo 5/2015 (TREBEP), artículo 90.1.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Cuando exceda de tres meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Cuando exceda de seis meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Cuando exceda de un año.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Desde el primer día si es suspensión firme.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B2 P9</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Conforme a la Ley 53/1984 de Incompatibilidades, ¿en qué plazo debe dictarse la resolución motivada reconociendo o declarando la incompatibilidad para el ejercicio de actividades privadas?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Ley 53/1984, artículo 14.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Un mes.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Dos meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tres meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Diez días hábiles.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B2 P10</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, cuando una persona física no obligada comunica su voluntad de relacionarse electrónicamente (o de dejar de hacerlo), ¿cuándo produce efectos dicha comunicación?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Real Decreto 203/2021, artículo 3.2.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>El mismo día de su presentación en el registro electrónico.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Al día siguiente hábil.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>A partir del quinto día hábil siguiente a aquel en que el órgano competente haya tenido constancia de la misma.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>A los diez días naturales desde la comunicación.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Bloque 3 · Igualdad, Discapacidad, Dependencia y Datos</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>B3 P1</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según la LO 3/2007, ¿quién ostenta la legitimación procesal en los litigios sobre acoso sexual y acoso por razón de sexo?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: **Disposición adicional quinta, apartado uno, de la LO 3/2007** (que introduce el art. 11 bis.3 de la Ley de Enjuiciamiento Civil): «La persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso por razón de sexo».</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>La persona acosada y, con su autorización, los sindicatos más representativos.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Únicamente la persona acosada.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Los organismos públicos con competencia en la materia de forma exclusiva.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Las asociaciones de ámbito estatal cuyo fin sea la igualdad entre mujeres y hombres.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B3 P2</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Conforme a la LO 1/2004, durante la excedencia por razón de violencia de género de una funcionaria pública, ¿cuál es el régimen de reserva de puesto y retribuciones?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Artículo 89.5 del TREBEP (Real Decreto Legislativo 5/2015, BOE-A-2015-11719): durante los seis primeros meses tendrán derecho a la reserva del puesto de trabajo, y durante los dos primeros meses de esta excedencia la funcionaria tendrá derecho a percibir las retribuciones íntegras. El texto consolidado de la LO 1/2004 (BOE-A-2004-21760) recoge la reserva del puesto durante los seis primeros meses, pero no la regla de las retribuciones íntegras de los dos primeros meses, que consta en el art. 89.5 del TREBEP.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Reserva del puesto durante 12 meses y retribuciones íntegras durante los 3 primeros meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Reserva del puesto durante 6 meses, sin derecho a retribución en ningún mes.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Reserva del puesto durante los 6 primeros meses y retribuciones íntegras durante los 2 primeros meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Reserva del puesto durante 2 años y retribuciones del 75 % durante los 6 primeros meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B3 P3</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>De acuerdo con la LO 1/2004, ¿a cuánto asciende la ayuda económica de pago único para una víctima de violencia de género con rentas no superiores al 75 % del SMI que tenga reconocida una discapacidad igual o superior al 33 %, sin responsabilidades familiares?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: **Artículo 27.2 de la LO 1/2004**: la ayuda general es equivalente a 6 meses de subsidio por desempleo, y cuando la víctima tenga reconocida oficialmente una discapacidad en grado igual o superior al 33 %, el importe será equivalente a **doce meses** de subsidio por desempleo.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>6 meses de subsidio por desempleo.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>12 meses de subsidio por desempleo.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>18 meses de subsidio por desempleo.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>24 meses de subsidio por desempleo.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B3 P4</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según el RDL 1/2013, ¿qué asimilación de grado de discapacidad corresponde a quienes tengan reconocida oficialmente una situación de dependencia en Grado II o Grado III?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: **Artículo 4.2 del RDL 1/2013**: se considera que presentan una discapacidad del 33 % quienes tengan reconocido Grado I de dependencia y del **65 %** quienes tengan reconocido **Grado II y III**, no siendo de aplicación esta asimilación en el ámbito tributario.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Una discapacidad del 33 % a todos los efectos, incluidos los tributarios.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Una discapacidad del 65 %, no siendo de aplicación en el ámbito tributario.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Una discapacidad del 75 % únicamente en el ámbito laboral.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>No existe asimilación automática para los grados II y III.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B3 P5</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Conforme al RDL 1/2013, las empresas públicas y privadas que empleen a 50 o más trabajadores están obligadas a reservar para personas con discapacidad al menos:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: **Artículo 42.1 del RDL 1/2013**: las empresas públicas y privadas con 50 o más trabajadores vendrán obligadas a que, al menos, el **2 por 100** sean trabajadores con discapacidad.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>El 1 % de los puestos de trabajo.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>El 2 % de los puestos de trabajo.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>El 3 % de los puestos de trabajo.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>El 5 % de los puestos de trabajo.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B3 P6</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>En el marco de la Ley 39/2006 (Dependencia), ¿cuál es el plazo máximo entre la fecha de entrada de la solicitud y la resolución de reconocimiento de la prestación de dependencia?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: **Disposición final primera, apartado 2, de la Ley 39/2006**: el plazo máximo entre la fecha de entrada de la solicitud y la resolución de reconocimiento de la prestación de dependencia será de **tres meses**.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Un mes.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Tres meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Seis meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Doce meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B3 P7</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según la Ley 4/2023 (Trans y LGTBI), ¿a partir de qué edad puede una persona de nacionalidad española solicitar por sí misma ante el Registro Civil la rectificación de la mención registral relativa al sexo sin necesidad de asistencia ni autorización judicial?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: **Artículo 43.1 de la Ley 4/2023**: toda persona de nacionalidad española **mayor de dieciséis años** podrá solicitar por sí misma ante el Registro Civil la rectificación de la mención registral relativa al sexo.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Desde los 12 años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Desde los 14 años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Desde los 16 años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Desde los 18 años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B3 P8</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>De acuerdo con la Ley 4/2023, en el procedimiento de rectificación registral del sexo, ¿cuál es el plazo máximo desde la comparecencia inicial para citar a la persona legitimada a su segunda comparecencia de ratificación?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: **Artículo 44.8 de la Ley 4/2023**: en el plazo máximo de **tres meses** desde la comparecencia inicial reiterando la solicitud, la persona encargada del Registro Civil deberá citar a la persona legitimada para que comparezca de nuevo y ratifique su solicitud.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Un mes.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Tres meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Seis meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Doce meses.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B3 P9</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Conforme a la LO 3/2018 (LOPDGDD), ¿a partir de qué edad puede fundarse únicamente en el consentimiento del menor el tratamiento de sus datos personales?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: **Artículo 7.1 de la LO 3/2018**: el tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea **mayor de catorce años**.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>A partir de los 12 años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>A partir de los 13 años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>A partir de los 14 años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>A partir de los 16 años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B3 P10</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según la LO 3/2018, ¿en qué plazo prescriben las sanciones impuestas por importe comprendido entre 40.001 y 300.000 euros?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: **Artículo 78.1.b) de la LO 3/2018**: las sanciones por importe comprendido entre 40.001 y 300.000 euros prescriben **a los dos años**.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Al año.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>A los dos años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>A los tres años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>A los cuatro años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Bloque 4 · Temario Específico Seguridad Social</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>B4 P1</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Conforme al artículo 38.2 de la LGSS, tras la notificación de la providencia de apremio, ¿de qué plazo dispone el sujeto responsable para ingresar la deuda antes de que sean exigibles los intereses de demora y se proceda al embargo de sus bienes?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Art. 38.2 LGSS (RDL 8/2015)</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>10 días hábiles.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>15 días siguientes a su recepción o publicación.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>20 días naturales.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>1 mes desde la notificación.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B4 P2</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según el artículo 178.1.b) de la LGSS, para acceder a la prestación por nacimiento y cuidado de menor, si la persona trabajadora tiene cumplidos 21 años y es menor de 26 en la fecha del nacimiento, ¿qué período mínimo de cotización se exige?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Art. 178.1.b) LGSS (RDL 8/2015)</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>No se exige período mínimo de cotización.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>180 días en los 5 años anteriores.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>90 días cotizados dentro de los 7 años inmediatamente anteriores al inicio del descanso, o 180 días a lo largo de su vida laboral.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>360 días cotizados dentro de los 6 años anteriores.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B4 P3</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>De acuerdo con el artículo 170.2 de la LGSS, agotado el plazo de duración de 365 días de incapacidad temporal, ¿quién es el único competente para emitir el alta médica por curación, mejoría o incomparecencia injustificada?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Art. 170.2 LGSS (RDL 8/2015)</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>El servicio público de salud correspondiente.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>La mutua colaboradora con la Seguridad Social.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>La inspección médica del Instituto Nacional de la Seguridad Social (INSS).</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>La Tesorería General de la Seguridad Social.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B4 P4</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según el artículo 195.3.a) de la LGSS, en caso de pensión de incapacidad permanente derivada de enfermedad común, si el sujeto causante tiene menos de 31 años de edad, el período mínimo de cotización exigible será:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: A. Cita BOE: Art. 195.3.a) LGSS (RDL 8/2015)</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>La tercera parte del tiempo transcurrido entre la fecha en que cumplió los 16 años y la del hecho causante.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>La cuarta parte del tiempo transcurrido entre los 20 años y el hecho causante, con un mínimo de 5 años.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>1.800 días en los 10 años inmediatamente anteriores.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>180 días en los 5 años inmediatamente anteriores.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B4 P5</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Conforme a la Disposición Transitoria Vigésima de la Ley 27/2011, para acceder a la jubilación ordinaria a los 65 años a partir del año 2027, ¿qué período mínimo de cotización deberá acreditarse?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: D. Cita BOE: Disposición Transitoria 20.ª Ley 27/2011</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>37 años y 6 meses o más.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>38 años o más.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>38 años y 3 meses o más.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>38 años y 6 meses o más.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B4 P6</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según el artículo 219.1 de la LGSS, si el sujeto causante se encontraba en alta o situación asimilada a la de alta y fallece por enfermedad común, ¿qué período de cotización se exige para causar derecho a la pensión de viudedad?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Art. 219.1 LGSS (RDL 8/2015)</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>180 días en los 5 años anteriores.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>500 días dentro de los 5 años inmediatamente anteriores al hecho causante.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>15 años a lo largo de toda la vida laboral en todo caso.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>No se exige período previo de cotización.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B4 P7</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Conforme al artículo 270.2 de la LGSS, ¿qué porcentajes se aplican a la base reguladora para determinar la cuantía de la prestación contributiva por desempleo?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Art. 270.2 LGSS (RDL 8/2015)</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>75% durante toda la duración de la prestación.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>70% durante los primeros 180 días y 60% a partir del día 181.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>70% durante los primeros 180 días y 50% a partir del día 181.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>80% del IPREM durante los primeros 180 días.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B4 P8</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según el artículo 268.1 y 2 de la LGSS, si un trabajador solicita la prestación por desempleo transcurrido el plazo de 15 días desde la situación legal de desempleo:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Art. 268.1 y 2 LGSS (RDL 8/2015)</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pierde definitivamente el derecho a la prestación por ese empleo.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Se le reconoce desde la fecha de la situación legal de desempleo sin penalización.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Se le reconoce a partir de la fecha de la solicitud, perdiendo tantos días de prestación como medien entre la fecha en que hubiera nacido el derecho y la de la solicitud.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Se suspende el derecho durante un plazo de espera de un mes.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B4 P9</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>De acuerdo con el artículo 28.3 de la Ley 19/2021, ¿cuál es el plazo máximo del que dispone el INSS para dictar y notificar la resolución de una solicitud de Ingreso Mínimo Vital y cuál es el efecto del silencio administrativo?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: B. Cita BOE: Art. 28.3 Ley 19/2021</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>3 meses; silencio positivo.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>6 meses desde la entrada en registro; silencio desestimatorio.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>30 días hábiles; silencio desestimatorio.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>6 meses; silencio positivo.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>B4 P10</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Según el artículo 104.1 de la LGSS, ¿a qué entidad corresponde la titularidad del patrimonio único de la Seguridad Social?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Respuesta correcta: C. Cita BOE: Art. 104.1 LGSS (RDL 8/2015)</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Al Instituto Nacional de la Seguridad Social (INSS).</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Al Ministerio de Inclusión, Seguridad Social y Migraciones.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>A la Tesorería General de la Seguridad Social (TGSS).</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Al Fondo de Reserva de la Seguridad Social.</p>]]></text>
+      <feedback format="html"><text></text></feedback>
+    </answer>
+  </question>
+</quiz>

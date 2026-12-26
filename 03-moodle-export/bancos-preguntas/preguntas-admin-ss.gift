@@ -1,0 +1,330 @@
+// Banco de preguntas del piloto Cuerpo Administrativo de la Seguridad Social
+// Convocatoria BOE-A-2026-27055. 40 preguntas extraidas de los contenidos de NotebookLM.
+
+$CATEGORY: $course$/Bloque 1 · Constitución e Instituciones
+
+::B1 P1::¿Qué mayoría se exige en el Congreso de los Diputados y en el Senado para aprobar una reforma constitucional por el procedimiento ordinario en primera instancia? {
+  ~Mayoría absoluta en ambas Cámaras.
+  ~Dos tercios de cada una de las Cámaras.
+  =Tres quintos de cada una de las Cámaras.
+  ~Mayoría simple en el Senado y absoluta en el Congreso.
+  ####Respuesta correcta\: C. Cita BOE\: Art. 167.1 CE («Los proyectos de reforma constitucional deberán ser aprobados por una mayoría de tres quintos de cada una de las Cámaras»).
+}
+
+::B1 P2::¿Cuál de los siguientes derechos puede ser suspendido de forma individual para personas determinadas en investigaciones sobre bandas armadas o elementos terroristas? {
+  ~El derecho a la vida y a la integridad física y moral.
+  =El secreto de las comunicaciones.
+  ~El derecho a la tutela judicial efectiva.
+  ~El derecho de huelga.
+  ####Respuesta correcta\: B. Cita BOE\: Art. 55.2 CE, que permite suspender de forma individual los derechos reconocidos en los arts. 17.2 (duración de la detención preventiva), 18.2 (inviolabilidad del domicilio) y 18.3 (secreto de las comunicaciones).
+}
+
+::B1 P3::¿Cuál es el plazo general para interponer un recurso de amparo constitucional frente a violaciones de derechos originadas por un acto u omisión de un órgano judicial? {
+  ~15 días.
+  ~20 días.
+  =30 días.
+  ~3 meses.
+  ####Respuesta correcta\: C. Cita BOE\: Art. 44.2 LOTC (LO 2/1979) («El plazo para interponer el recurso de amparo será de 30 días, a partir de la notificación de la resolución recaída en el proceso judicial»).
+}
+
+::B1 P4::Según el artículo 65.2 de la Constitución Española, ¿qué acto del Rey NO necesita ser refrendado? {
+  ~La sanción y promulgación de las leyes.
+  ~El nombramiento del Presidente del Tribunal Constitucional.
+  =El nombramiento y relevo libre de los miembros civiles y militares de su Casa.
+  ~La convocatoria de referéndum.
+  ####Respuesta correcta\: C. Cita BOE\: Arts. 64.1 y 65.2 CE («El Rey nombra y releva libremente a los miembros civiles y militares de su Casa», constituyendo la excepción al refrendo exigido con carácter general en el art. 64.1).
+}
+
+::B1 P5::Si en la elección del Defensor del Pueblo no se alcanza la mayoría de tres quintos en ambas Cámaras en la primera votación, ¿qué mayorías bastan tras formularse nuevas propuestas en el plazo máximo de un mes? {
+  ~Mayoría absoluta en el Congreso y mayoría simple en el Senado.
+  =Tres quintos del Congreso y mayoría absoluta del Senado.
+  ~Tres quintos del Senado y mayoría absoluta del Congreso.
+  ~Mayoría simple en ambas Cámaras.
+  ####Respuesta correcta\: B. Cita BOE\: Art. 2.5 LODP (LO 3/1981) («En caso de no alcanzarse las mencionadas mayorías, se procederá en nueva sesión de la Comisión, y en el plazo máximo de un mes, a formular sucesivas propuestas. En tales casos una vez conseguida la mayoría de los tres quintos en el Congreso, la designación quedará realizada al alcanzarse la mayoría absoluta del Senado»).
+}
+
+::B1 P6::Según la redacción vigente del artículo 26 de la Ley Orgánica del Poder Judicial, ¿cuál de los siguientes NO figura entre los tribunales a los que se atribuye el ejercicio de la potestad jurisdiccional? {
+  ~Tribunales de Instancia.
+  ~Tribunal Central de Instancia.
+  =Tribunales Económico-Administrativos.
+  ~Audiencias Provinciales.
+  ####Respuesta correcta\: C. Cita BOE\: Art. 26 LOPJ (LO 6/1985), que enumera\: Jueces y juezas de paz, Tribunales de Instancia, Audiencias Provinciales, Tribunales Superiores de Justicia, Tribunal Central de Instancia, Audiencia Nacional y Tribunal Supremo.
+}
+
+::B1 P7::¿Cuál es el plazo que debe transcurrir como mínimo desde la presentación de una moción de censura hasta que pueda ser votada en el Congreso de los Diputados? {
+  ~48 horas.
+  =5 días.
+  ~10 días.
+  ~15 días.
+  ####Respuesta correcta\: B. Cita BOE\: Art. 113.3 CE («La moción de censura no podrá ser votada hasta que transcurran cinco días desde su presentación»).
+}
+
+::B1 P8::En la organización central de la Administración General del Estado, ¿cuáles son los únicos órganos superiores? {
+  ~Los Ministros y los Subsecretarios.
+  ~Los Ministros, los Secretarios de Estado y los Subsecretarios.
+  =Los Ministros y los Secretarios de Estado.
+  ~Los Secretarios de Estado y los Secretarios Generales.
+  ####Respuesta correcta\: C. Cita BOE\: Art. 55.3.a) LRJSP (Ley 40/2015) («Órganos superiores\: 1.º Los Ministros. 2.º Los Secretarios de Estado»).
+}
+
+::B1 P9::De acuerdo con la Ley 7/1985 (LRBRL), ¿a partir de qué umbral de población es obligatorio que un municipio preste el servicio de transporte colectivo urbano de viajeros y medio ambiente urbano? {
+  ~Más de 5.000 habitantes.
+  ~Más de 20.000 habitantes.
+  =Más de 50.000 habitantes.
+  ~Más de 100.000 habitantes.
+  ####Respuesta correcta\: C. Cita BOE\: Art. 26.1.d) LRBRL (Ley 7/1985) («En los Municipios con población superior a 50.000 habitantes, además\: transporte colectivo urbano de viajeros y medio ambiente urbano»).
+}
+
+::B1 P10::Según el Real Decreto 501/2024, ¿qué rango tiene la Secretaría General de Inclusión dentro del Ministerio de Inclusión, Seguridad Social y Migraciones? {
+  ~Rango de Secretaría de Estado.
+  =Rango de Subsecretaría.
+  ~Rango de Dirección General.
+  ~Rango de Subdirección General.
+  ####Respuesta correcta\: B. Cita BOE\: Art. 1.3.c) del RD 501/2024 («La Secretaría General de Inclusión, con rango de Subsecretaría»).
+}
+
+$CATEGORY: $course$/Bloque 2 · Derecho Administrativo y Empleo Público
+
+::B2 P1::En los procedimientos iniciados a solicitud del interesado, si la norma reguladora no fija el plazo máximo para notificar la resolución expresa, ¿cuál será dicho plazo? {
+  ~Un mes.
+  =Tres meses.
+  ~Seis meses.
+  ~Diez días hábiles.
+  ####Respuesta correcta\: B. Cita BOE\: Ley 39/2015, artículo 21.3 (cuando las normas reguladoras no fijen el plazo máximo, éste será de tres meses).
+}
+
+::B2 P2::¿Qué efecto tiene el silencio administrativo en un recurso de alzada interpuesto contra la desestimación por silencio administrativo de una solicitud (no incluida en las materias de silencio desestimatorio del art. 24.1, segundo párrafo)? {
+  ~Desestimatorio en todo caso.
+  ~Caducidad del recurso a los tres meses.
+  =Estimatorio, si llegado el plazo de resolución no se dicta y notifica resolución expresa.
+  ~Inadmisible por falta de acto expreso previo.
+  ####Respuesta correcta\: C. Cita BOE\: Ley 39/2015, artículo 24.1, párrafo tercero (en relación con el art. 122.2).
+}
+
+::B2 P3::Cuando una notificación por medios electrónicos sea de carácter obligatorio o elegida expresamente por el interesado, ¿cuándo se entenderá rechazada? {
+  ~A los cinco días hábiles desde su puesta a disposición sin acceder a su contenido.
+  ~A los diez días hábiles desde su puesta a disposición sin acceder a su contenido.
+  =A los diez días naturales desde su puesta a disposición sin acceder a su contenido.
+  ~A los quince días naturales desde el envío del aviso electrónico.
+  ####Respuesta correcta\: C. Cita BOE\: Ley 39/2015, artículo 43.2 (y RD 203/2021, arts. 44.5 y 45.1).
+}
+
+::B2 P4::¿Cuál es el plazo para declarar la lesividad de un acto favorable anulable desde que se dictó el acto administrativo? {
+  ~Dos años.
+  =Cuatro años.
+  ~Seis meses.
+  ~Un año.
+  ####Respuesta correcta\: B. Cita BOE\: Ley 39/2015, artículo 107.2 (no podrá adoptarse una vez transcurridos cuatro años desde que se dictó el acto).
+}
+
+::B2 P5::¿Cuál es el plazo máximo para dictar y notificar la resolución de un recurso potestativo de reposición? {
+  =Un mes.
+  ~Dos meses.
+  ~Tres meses.
+  ~Quince días.
+  ####Respuesta correcta\: A. Cita BOE\: Ley 39/2015, artículo 124.2.
+}
+
+::B2 P6::¿Qué plazo tiene el interesado para interponer un recurso contencioso-administrativo frente a una actuación en vía de hecho si NO hubiera formulado requerimiento previo a la Administración? {
+  ~Diez días desde el inicio de la actuación.
+  =Veinte días desde el día en que se inició la actuación administrativa en vía de hecho.
+  ~Dos meses desde el inicio de la actuación.
+  ~Seis meses desde la finalización de la vía de hecho.
+  ####Respuesta correcta\: B. Cita BOE\: Ley 29/1998, artículo 46.3 (si no hubiere requerimiento, veinte días desde el inicio de la actuación; si lo hubiera, diez días desde la terminación del plazo del art. 30).
+}
+
+::B2 P7::Según el TREBEP, ¿cuál es la duración del permiso por fallecimiento del cónyuge, pareja de hecho o familiar dentro del primer grado de consanguinidad? {
+  ~Cinco días hábiles.
+  =Diez días hábiles.
+  ~Tres días hábiles en la misma localidad y cinco en distinta localidad.
+  ~Cuatro días hábiles.
+  ####Respuesta correcta\: B. Cita BOE\: Real Decreto Legislativo 5/2015 (TREBEP), artículo 48.a bis).
+}
+
+::B2 P8::¿A partir de qué tiempo de duración determina la suspensión de funciones la pérdida del puesto de trabajo del funcionario? {
+  ~Cuando exceda de tres meses.
+  =Cuando exceda de seis meses.
+  ~Cuando exceda de un año.
+  ~Desde el primer día si es suspensión firme.
+  ####Respuesta correcta\: B. Cita BOE\: Real Decreto Legislativo 5/2015 (TREBEP), artículo 90.1.
+}
+
+::B2 P9::Conforme a la Ley 53/1984 de Incompatibilidades, ¿en qué plazo debe dictarse la resolución motivada reconociendo o declarando la incompatibilidad para el ejercicio de actividades privadas? {
+  ~Un mes.
+  =Dos meses.
+  ~Tres meses.
+  ~Diez días hábiles.
+  ####Respuesta correcta\: B. Cita BOE\: Ley 53/1984, artículo 14.
+}
+
+::B2 P10::Según el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, cuando una persona física no obligada comunica su voluntad de relacionarse electrónicamente (o de dejar de hacerlo), ¿cuándo produce efectos dicha comunicación? {
+  ~El mismo día de su presentación en el registro electrónico.
+  ~Al día siguiente hábil.
+  =A partir del quinto día hábil siguiente a aquel en que el órgano competente haya tenido constancia de la misma.
+  ~A los diez días naturales desde la comunicación.
+  ####Respuesta correcta\: C. Cita BOE\: Real Decreto 203/2021, artículo 3.2.
+}
+
+$CATEGORY: $course$/Bloque 3 · Igualdad, Discapacidad, Dependencia y Datos
+
+::B3 P1::Según la LO 3/2007, ¿quién ostenta la legitimación procesal en los litigios sobre acoso sexual y acoso por razón de sexo? {
+  ~La persona acosada y, con su autorización, los sindicatos más representativos.
+  =Únicamente la persona acosada.
+  ~Los organismos públicos con competencia en la materia de forma exclusiva.
+  ~Las asociaciones de ámbito estatal cuyo fin sea la igualdad entre mujeres y hombres.
+  ####Respuesta correcta\: B. Cita BOE\: **Disposición adicional quinta, apartado uno, de la LO 3/2007** (que introduce el art. 11 bis.3 de la Ley de Enjuiciamiento Civil)\: «La persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso por razón de sexo».
+}
+
+::B3 P2::Conforme a la LO 1/2004, durante la excedencia por razón de violencia de género de una funcionaria pública, ¿cuál es el régimen de reserva de puesto y retribuciones? {
+  ~Reserva del puesto durante 12 meses y retribuciones íntegras durante los 3 primeros meses.
+  ~Reserva del puesto durante 6 meses, sin derecho a retribución en ningún mes.
+  =Reserva del puesto durante los 6 primeros meses y retribuciones íntegras durante los 2 primeros meses.
+  ~Reserva del puesto durante 2 años y retribuciones del 75 % durante los 6 primeros meses.
+  ####Respuesta correcta\: C. Cita BOE\: Artículo 89.5 del TREBEP (Real Decreto Legislativo 5/2015, BOE-A-2015-11719)\: durante los seis primeros meses tendrán derecho a la reserva del puesto de trabajo, y durante los dos primeros meses de esta excedencia la funcionaria tendrá derecho a percibir las retribuciones íntegras. El texto consolidado de la LO 1/2004 (BOE-A-2004-21760) recoge la reserva del puesto durante los seis primeros meses, pero no la regla de las retribuciones íntegras de los dos primeros meses, que consta en el art. 89.5 del TREBEP.
+}
+
+::B3 P3::De acuerdo con la LO 1/2004, ¿a cuánto asciende la ayuda económica de pago único para una víctima de violencia de género con rentas no superiores al 75 % del SMI que tenga reconocida una discapacidad igual o superior al 33 %, sin responsabilidades familiares? {
+  ~6 meses de subsidio por desempleo.
+  =12 meses de subsidio por desempleo.
+  ~18 meses de subsidio por desempleo.
+  ~24 meses de subsidio por desempleo.
+  ####Respuesta correcta\: B. Cita BOE\: **Artículo 27.2 de la LO 1/2004**\: la ayuda general es equivalente a 6 meses de subsidio por desempleo, y cuando la víctima tenga reconocida oficialmente una discapacidad en grado igual o superior al 33 %, el importe será equivalente a **doce meses** de subsidio por desempleo.
+}
+
+::B3 P4::Según el RDL 1/2013, ¿qué asimilación de grado de discapacidad corresponde a quienes tengan reconocida oficialmente una situación de dependencia en Grado II o Grado III? {
+  ~Una discapacidad del 33 % a todos los efectos, incluidos los tributarios.
+  =Una discapacidad del 65 %, no siendo de aplicación en el ámbito tributario.
+  ~Una discapacidad del 75 % únicamente en el ámbito laboral.
+  ~No existe asimilación automática para los grados II y III.
+  ####Respuesta correcta\: B. Cita BOE\: **Artículo 4.2 del RDL 1/2013**\: se considera que presentan una discapacidad del 33 % quienes tengan reconocido Grado I de dependencia y del **65 %** quienes tengan reconocido **Grado II y III**, no siendo de aplicación esta asimilación en el ámbito tributario.
+}
+
+::B3 P5::Conforme al RDL 1/2013, las empresas públicas y privadas que empleen a 50 o más trabajadores están obligadas a reservar para personas con discapacidad al menos\: {
+  ~El 1 % de los puestos de trabajo.
+  =El 2 % de los puestos de trabajo.
+  ~El 3 % de los puestos de trabajo.
+  ~El 5 % de los puestos de trabajo.
+  ####Respuesta correcta\: B. Cita BOE\: **Artículo 42.1 del RDL 1/2013**\: las empresas públicas y privadas con 50 o más trabajadores vendrán obligadas a que, al menos, el **2 por 100** sean trabajadores con discapacidad.
+}
+
+::B3 P6::En el marco de la Ley 39/2006 (Dependencia), ¿cuál es el plazo máximo entre la fecha de entrada de la solicitud y la resolución de reconocimiento de la prestación de dependencia? {
+  ~Un mes.
+  =Tres meses.
+  ~Seis meses.
+  ~Doce meses.
+  ####Respuesta correcta\: B. Cita BOE\: **Disposición final primera, apartado 2, de la Ley 39/2006**\: el plazo máximo entre la fecha de entrada de la solicitud y la resolución de reconocimiento de la prestación de dependencia será de **tres meses**.
+}
+
+::B3 P7::Según la Ley 4/2023 (Trans y LGTBI), ¿a partir de qué edad puede una persona de nacionalidad española solicitar por sí misma ante el Registro Civil la rectificación de la mención registral relativa al sexo sin necesidad de asistencia ni autorización judicial? {
+  ~Desde los 12 años.
+  ~Desde los 14 años.
+  =Desde los 16 años.
+  ~Desde los 18 años.
+  ####Respuesta correcta\: C. Cita BOE\: **Artículo 43.1 de la Ley 4/2023**\: toda persona de nacionalidad española **mayor de dieciséis años** podrá solicitar por sí misma ante el Registro Civil la rectificación de la mención registral relativa al sexo.
+}
+
+::B3 P8::De acuerdo con la Ley 4/2023, en el procedimiento de rectificación registral del sexo, ¿cuál es el plazo máximo desde la comparecencia inicial para citar a la persona legitimada a su segunda comparecencia de ratificación? {
+  ~Un mes.
+  =Tres meses.
+  ~Seis meses.
+  ~Doce meses.
+  ####Respuesta correcta\: B. Cita BOE\: **Artículo 44.8 de la Ley 4/2023**\: en el plazo máximo de **tres meses** desde la comparecencia inicial reiterando la solicitud, la persona encargada del Registro Civil deberá citar a la persona legitimada para que comparezca de nuevo y ratifique su solicitud.
+}
+
+::B3 P9::Conforme a la LO 3/2018 (LOPDGDD), ¿a partir de qué edad puede fundarse únicamente en el consentimiento del menor el tratamiento de sus datos personales? {
+  ~A partir de los 12 años.
+  ~A partir de los 13 años.
+  =A partir de los 14 años.
+  ~A partir de los 16 años.
+  ####Respuesta correcta\: C. Cita BOE\: **Artículo 7.1 de la LO 3/2018**\: el tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea **mayor de catorce años**.
+}
+
+::B3 P10::Según la LO 3/2018, ¿en qué plazo prescriben las sanciones impuestas por importe comprendido entre 40.001 y 300.000 euros? {
+  ~Al año.
+  =A los dos años.
+  ~A los tres años.
+  ~A los cuatro años.
+  ####Respuesta correcta\: B. Cita BOE\: **Artículo 78.1.b) de la LO 3/2018**\: las sanciones por importe comprendido entre 40.001 y 300.000 euros prescriben **a los dos años**.
+}
+
+$CATEGORY: $course$/Bloque 4 · Temario Específico Seguridad Social
+
+::B4 P1::Conforme al artículo 38.2 de la LGSS, tras la notificación de la providencia de apremio, ¿de qué plazo dispone el sujeto responsable para ingresar la deuda antes de que sean exigibles los intereses de demora y se proceda al embargo de sus bienes? {
+  ~10 días hábiles.
+  =15 días siguientes a su recepción o publicación.
+  ~20 días naturales.
+  ~1 mes desde la notificación.
+  ####Respuesta correcta\: B. Cita BOE\: Art. 38.2 LGSS (RDL 8/2015)
+}
+
+::B4 P2::Según el artículo 178.1.b) de la LGSS, para acceder a la prestación por nacimiento y cuidado de menor, si la persona trabajadora tiene cumplidos 21 años y es menor de 26 en la fecha del nacimiento, ¿qué período mínimo de cotización se exige? {
+  ~No se exige período mínimo de cotización.
+  ~180 días en los 5 años anteriores.
+  =90 días cotizados dentro de los 7 años inmediatamente anteriores al inicio del descanso, o 180 días a lo largo de su vida laboral.
+  ~360 días cotizados dentro de los 6 años anteriores.
+  ####Respuesta correcta\: C. Cita BOE\: Art. 178.1.b) LGSS (RDL 8/2015)
+}
+
+::B4 P3::De acuerdo con el artículo 170.2 de la LGSS, agotado el plazo de duración de 365 días de incapacidad temporal, ¿quién es el único competente para emitir el alta médica por curación, mejoría o incomparecencia injustificada? {
+  ~El servicio público de salud correspondiente.
+  ~La mutua colaboradora con la Seguridad Social.
+  =La inspección médica del Instituto Nacional de la Seguridad Social (INSS).
+  ~La Tesorería General de la Seguridad Social.
+  ####Respuesta correcta\: C. Cita BOE\: Art. 170.2 LGSS (RDL 8/2015)
+}
+
+::B4 P4::Según el artículo 195.3.a) de la LGSS, en caso de pensión de incapacidad permanente derivada de enfermedad común, si el sujeto causante tiene menos de 31 años de edad, el período mínimo de cotización exigible será\: {
+  =La tercera parte del tiempo transcurrido entre la fecha en que cumplió los 16 años y la del hecho causante.
+  ~La cuarta parte del tiempo transcurrido entre los 20 años y el hecho causante, con un mínimo de 5 años.
+  ~1.800 días en los 10 años inmediatamente anteriores.
+  ~180 días en los 5 años inmediatamente anteriores.
+  ####Respuesta correcta\: A. Cita BOE\: Art. 195.3.a) LGSS (RDL 8/2015)
+}
+
+::B4 P5::Conforme a la Disposición Transitoria Vigésima de la Ley 27/2011, para acceder a la jubilación ordinaria a los 65 años a partir del año 2027, ¿qué período mínimo de cotización deberá acreditarse? {
+  ~37 años y 6 meses o más.
+  ~38 años o más.
+  ~38 años y 3 meses o más.
+  =38 años y 6 meses o más.
+  ####Respuesta correcta\: D. Cita BOE\: Disposición Transitoria 20.ª Ley 27/2011
+}
+
+::B4 P6::Según el artículo 219.1 de la LGSS, si el sujeto causante se encontraba en alta o situación asimilada a la de alta y fallece por enfermedad común, ¿qué período de cotización se exige para causar derecho a la pensión de viudedad? {
+  ~180 días en los 5 años anteriores.
+  =500 días dentro de los 5 años inmediatamente anteriores al hecho causante.
+  ~15 años a lo largo de toda la vida laboral en todo caso.
+  ~No se exige período previo de cotización.
+  ####Respuesta correcta\: B. Cita BOE\: Art. 219.1 LGSS (RDL 8/2015)
+}
+
+::B4 P7::Conforme al artículo 270.2 de la LGSS, ¿qué porcentajes se aplican a la base reguladora para determinar la cuantía de la prestación contributiva por desempleo? {
+  ~75% durante toda la duración de la prestación.
+  =70% durante los primeros 180 días y 60% a partir del día 181.
+  ~70% durante los primeros 180 días y 50% a partir del día 181.
+  ~80% del IPREM durante los primeros 180 días.
+  ####Respuesta correcta\: B. Cita BOE\: Art. 270.2 LGSS (RDL 8/2015)
+}
+
+::B4 P8::Según el artículo 268.1 y 2 de la LGSS, si un trabajador solicita la prestación por desempleo transcurrido el plazo de 15 días desde la situación legal de desempleo\: {
+  ~Pierde definitivamente el derecho a la prestación por ese empleo.
+  ~Se le reconoce desde la fecha de la situación legal de desempleo sin penalización.
+  =Se le reconoce a partir de la fecha de la solicitud, perdiendo tantos días de prestación como medien entre la fecha en que hubiera nacido el derecho y la de la solicitud.
+  ~Se suspende el derecho durante un plazo de espera de un mes.
+  ####Respuesta correcta\: C. Cita BOE\: Art. 268.1 y 2 LGSS (RDL 8/2015)
+}
+
+::B4 P9::De acuerdo con el artículo 28.3 de la Ley 19/2021, ¿cuál es el plazo máximo del que dispone el INSS para dictar y notificar la resolución de una solicitud de Ingreso Mínimo Vital y cuál es el efecto del silencio administrativo? {
+  ~3 meses; silencio positivo.
+  =6 meses desde la entrada en registro; silencio desestimatorio.
+  ~30 días hábiles; silencio desestimatorio.
+  ~6 meses; silencio positivo.
+  ####Respuesta correcta\: B. Cita BOE\: Art. 28.3 Ley 19/2021
+}
+
+::B4 P10::Según el artículo 104.1 de la LGSS, ¿a qué entidad corresponde la titularidad del patrimonio único de la Seguridad Social? {
+  ~Al Instituto Nacional de la Seguridad Social (INSS).
+  ~Al Ministerio de Inclusión, Seguridad Social y Migraciones.
+  =A la Tesorería General de la Seguridad Social (TGSS).
+  ~Al Fondo de Reserva de la Seguridad Social.
+  ####Respuesta correcta\: C. Cita BOE\: Art. 104.1 LGSS (RDL 8/2015)
+}
